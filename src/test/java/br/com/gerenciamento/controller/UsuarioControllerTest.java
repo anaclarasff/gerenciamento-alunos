@@ -34,7 +34,7 @@ public class UsuarioControllerTest {
         usuarioRepository.deleteAll();
     }
 
-    // OBRIGATÓRIO: POST /salvarUsuario com dados válidos e e-mail novo
+    // salvarUsuario com dados válidos e e-mail novo
     @Test
     public void salvarUsuarioValidoCadastraERedirecionaParaRaiz() throws Exception {
         mockMvc.perform(post("/salvarUsuario")

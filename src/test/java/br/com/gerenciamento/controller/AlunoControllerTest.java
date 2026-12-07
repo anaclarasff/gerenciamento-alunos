@@ -49,7 +49,7 @@ public class AlunoControllerTest {
         return alunoRepository.save(aluno);
     }
 
-    // OBRIGATÓRIO: GET /alunos-ativos
+    // alunos ativos
     @Test
     @SuppressWarnings("unchecked")
     public void alunosAtivosRetornaViewEListaDeAtivos() throws Exception {
